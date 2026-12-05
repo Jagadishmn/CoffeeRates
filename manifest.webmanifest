@@ -1,0 +1,10 @@
+{
+  "name": "Coffee Rates",
+  "short_name": "Coffee Rates",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f9f9f9",
+  "theme_color": "#2c4a2e",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
